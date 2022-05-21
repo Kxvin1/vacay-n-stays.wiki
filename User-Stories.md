@@ -1,3 +1,5 @@
+## User Auth
+
 ### Sign Up
 
 - As an unregistered user, I want to be able to sign up for a website via the sign up link
@@ -100,3 +102,11 @@
 
 - As a logged in user, I want to be able to delete Reviews I have made
   - I would like to be able to delete my Review on a specific Vacation Spot Page
+
+## Browse
+
+- As a logged in or logged out user, I want to be able to see all possible Vacation Spots
+
+## Search
+
+ - As a logged in user, I would like to be able to search for Vacation Spots on any page
