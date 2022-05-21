@@ -11,7 +11,7 @@
   - Visit their Profile Page (either button won't exist or give them a forbidden 403 error
 
 ## 2. Spots (Full CRUD)
-- Create: Users can add Vacation Spots -- upon creation, each Vacation Spot will automatically generate nearby accommodations (hotels only? what's the radius?) 
+- Create: Users can add Vacation Spots -- either a Home or a Hotel
 - Read: Users can view Spots. Logged in Users will have a "Your Spots" page that shows all their Spots on a Map
 - Update: Users can edit Vacation Spots they've made. This will be done on the user's "Your Spots" page
 - Delete: Users can delete Vacation Spots they've made. This will be done on the user's "Your Spots" page
@@ -19,7 +19,7 @@
 ## 3. Bookings (Full CRUD)
 - Create: Users can create a booking to a Vacation Spot
 - Read: Users can see the bookings they have scheduled and also past bookings
-- Update: Users can edit a booking (if it has not occurred yet)
+- Update: Users can edit a booking by changing the date (if it has not occurred yet) -- optional?
 - Delete: Users can delete a booking (if it has not occurred yet)
 
 ## 4. Reviews (Full CRUD)
@@ -30,11 +30,10 @@
   - Delete a review they have made on a Vacation Spot
 
 ## 5. Search 
-  - Search for images by XYZ (location? tags? something else?)
+  - Search for images by XYZ (state? city? something else?)
 
 ## 6. Google Maps API
-  - View Vacation Spots on a Map
-  - Will auto generate nearby accommodations when a Vacation Spot is created
+  - When created each spot will generate a view of the Vacation Spot on Google maps
 
 ## 7. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
