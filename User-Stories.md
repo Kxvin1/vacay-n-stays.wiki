@@ -1,4 +1,4 @@
-## User Auth
+# User Auth
 
 ### Sign Up
 
@@ -31,7 +31,7 @@
     - I can log out of my account and be redirected to the homepage
       - So that I can easily log out and keep my information secure.
 
-## Spots
+# Spots
 
 ### Create
 
@@ -55,7 +55,7 @@
   - I would like to be able to Delete my Vacation Spots on my Profile Page
 
 
-## Bookings
+# Bookings
 
 ### Create
 
@@ -80,7 +80,7 @@
 
 
 
-## Reviews
+# Reviews
 
 ### Create
 
@@ -103,10 +103,10 @@
 - As a logged in user, I want to be able to delete Reviews I have made
   - I would like to be able to delete my Review on a specific Vacation Spot Page
 
-## Browse
+# Browse
 
 - As a logged in or logged out user, I want to be able to see all possible Vacation Spots
 
-## Search
+# Search
 
  - As a logged in user, I would like to be able to search for Vacation Spots on any page
