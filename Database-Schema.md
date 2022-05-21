@@ -77,5 +77,5 @@ Schema of the PostgreSQL database
 | imageId       | integer       | foreign key  |
 * `userId` references `Users` table
 * `imageId` references `Images` table
+![db_vacay_1](https://user-images.githubusercontent.com/97649189/169667650-227c5907-82a7-43d5-8f73-27560fdffa86.png)
 
-![db_vacay](https://user-images.githubusercontent.com/97649189/169667601-f8ae9860-541b-4939-987c-c37f74e683fc.png)
