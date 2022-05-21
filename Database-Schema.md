@@ -7,25 +7,27 @@ Schema of the PostgreSQL database
 ``` diff
 
 + Users Table
-  - Many to Many: 
-  - One to Many: 
+  - One to Many: User hasMany Spots (fk: userId)
+  - One to Many: User hasMany Bookings (fk: userId)
+  - One to Many: User hasMany Reviews (fk: userId)
 
 
 + Spots Table
-  - Many to Many: 
-  - Many to One:
-  - One to Many: 
+  - Many to One: Spots belongsTo User (fk: userId)
+  - One to Many: Spot hasMany Images (fk: spotId)
+  - One to Many: Spot hasMany Bookings (fk: spotId)
+  - One to Many: Spot hasMany Reviews (fk: spotId)
 
 + Bookings Table
-  - Many to One: 
-  - Many to One: 
+  - Many to One: Bookings belongsTo User (fk: userId)
+  - Many to One: Bookings belongsTo Spots (fk: spotId)
 
 + Reviews Table
-  - Many to One: 
+  - Many to One: Reviews belongsTo User (fk: userId)
+  - Many to One: Reviews belongsTo Spots (fk: spotId)
 
 + Images Table
-  - Many to Many: 
-  - Many to Many: 
+  - Many to One: Images belongsTo Spot (fk: spotId)
 
 ```
 
