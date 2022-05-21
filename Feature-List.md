@@ -3,7 +3,7 @@
 ## 1. New account creation, log in, log out, and demo login
 - Users can sign up, log in, and log out
 - Users can use a demo log in to try the site
-- Logged out users are redirected to the Main Page
+- Logged out users are redirected to the Main Page that contains all of the Vacation Spots
 - Users that aren't logged in can't: 
   - Create/Update/Delete Vacation Spots
   - Create/Update/Delete Bookings
