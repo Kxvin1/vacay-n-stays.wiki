@@ -82,61 +82,21 @@
 
 ### Create
 
-- As a logged in user, I would like to be able to leave a review for the movie at the bottom of the page.
-  - Upon successful completion of the review, I would like the review to appear at the top of the reviews without having to reload the page.
-- When I enter invalid data on the review:
-  - I would like the website to inform me of the validations I failed to pass.
+- As a logged in user, I want to be able to leave Reviews for Vacation Spots
+  - I would like to be able to leave a Review on specific Vacation Spot page
+    - There should be a text box to leave my written Review and clickable Star Rating buttons for my numeric Review
 
 ### Read
 
-- I would like to be able to view reviews left on movies at the bottom of the movie's information page.
+- As a logged in user, I want to be able to see all the Reviews for a Vacation Spot
+  - On a Vacation Spot Page, I would like to see all Reviews 
 
 ### Update
 
-- I would like to be able to edit a review I have left by clicking a button and filling out a form.
-  - I would like the edit form to be prefilled with my previous review.
-  - Upon successful completion of the edit form, I would like the review to appear at the top of the reviews without having to reload the page.
-- When I enter invalid data on the review edit form:
-  - I would like the website to inform me of the validations I failed to pass.
+- As a logged in user, I want to be able to edit Reviews I have made
+  - I would like to be able to Edit my Review on a specific Vacation Spot Page
 
 ### Delete
 
-- I would like to be able to delete a review I have left on the movie.
-  - I would like a confirmation and cancel button to appear to make sure that I want to delete the review from the movie.
-    - Upon successful deletion, I would like the page to reflect the change without having to reload the page.
-
-## Movie Pages
-
-
-### Display
-
-- As a user, regardless of whether or not I am logged in, I would like to be able to view information about the movie
-  - Information I would like displayed includes: Title, Picture, Synopsis, Average Rating, Genre, Reviews and Basic Info.
-
-### User Interaction
-
-- As a logged in user, I would also like to interact with the movie information page.
-  - I would like to be able to give it a rating from 1 to 5 stars and that rating persist when I leave the page.
-  - I would like to be able to set the movie to one of my Watch Lists and that choice persist when I leave the page.
-  - I would like to be able to leave a review on the movie page.
-
-
-## Landing Page
-
-
-### Display
-
-- As a user, regardless of log in status, I would like to be able to see a list of recent releases as well as a list of popular movies.
-- As a logged in user, I would like for my three available Watch Lists to be displayed
-  - So that I can easily navigate to their dedicated pages.
-
-## Profile Page -- BONUS
-
-- As a logged in user, I want to be able to access a profile page
-  - This page should have a profile picture that I can edit.
-  - This page should have an area for a bio that I can fill out.
-  - This page should display all the movies on my watch lists.
-    - I would also like to have a button to take me to my watch lists, so that I can edit them.
-- When I enter invalid data on the profile form:
-  - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
-    - So that I can try again without needing to refill forms I entered valid data into.
+- As a logged in user, I want to be able to delete Reviews I have made
+  - I would like to be able to delete my Review on a specific Vacation Spot Page
