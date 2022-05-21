@@ -31,7 +31,8 @@ Schema of the PostgreSQL database
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
 | id            | integer       | PK, not null |
-| username      | string(3, 256)    | unique, not null |
+| first_name    | string(80)    |     not null |
+| last_name    | string(80)    |     not null |
 | email         | string(3, 30)    | unique, not null |
 | hashedPassword| string.binary | unique, not null |
 
@@ -43,9 +44,16 @@ Schema of the PostgreSQL database
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key |
-| imageURL      | string        |   not null |
-| tags          | array          | defaultValue = []    |
-| favoritedCount| integer     |  not null, defaultValue = 0  |
+| name          | string        |   not null |
+| description   | string        |   not null |
+| address       | string        |   not null |
+| city          | string        |   not null |
+| state         | string        |   not null |
+| country       | string        |   not null |
+| lat           | decimal       |   not null |
+| lng           | decimal       |   not null |
+| price         | decimal       |   not null |
+
 * `userId` references `Users` table
 
 ## `Bookings table`
@@ -53,29 +61,34 @@ Schema of the PostgreSQL database
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key  |
-| uploaderId    | integer       | foreign key  |
-| commentText   | text          | not null  |
+| spotId        | integer       | foreign key  |
+| check_in      | datetime      | not null  |
+| check_out     | datetime      | not null  |
+
 * `userId` references `Users` table
-* `uploaderId` references `Users` table
+* `spotId` references `Spots` table
 
 ## `Reviews table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | userId        | integer       | foreign key |
-| fullName      | string        |   not null |
-| location      | string        |   not null |
-| avatar        | string        |   defaultValue = "default-avatar.jpg" |
-| biography     | text          |   not null |
+| spotId        | integer       | foreign key |
+| comment       | string        |   not null |
+| cleanliness   | integer       |   not null |
+| location      | integer       |   not null |
+| value         | integer       |   not null |
+| date          | integer       |   not null |
 * `userId` references `Users` table
+* `spotId` references `Spots` table
 
 ## `Images table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
-| userId        | integer       | foreign key  |
-| imageId       | integer       | foreign key  |
-* `userId` references `Users` table
-* `imageId` references `Images` table
+| spotId        | integer       | foreign key  |
+| url           | string       | not null  |
+
+* `spotId` references `Spots` table
 ![db_vacay_1](https://user-images.githubusercontent.com/97649189/169667650-227c5907-82a7-43d5-8f73-27560fdffa86.png)
 
