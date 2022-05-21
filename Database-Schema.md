@@ -1,6 +1,6 @@
 Schema of the PostgreSQL database
 
-## Associations (ignore the data in here for now, it's from my Wallpaper DB. Edit it later as a group)
+## Associations (ignore the data in here for now, it's from my Wallpapr DB. Edit it later as a group)
 
 ``` diff
 
