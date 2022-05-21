@@ -1,6 +1,8 @@
 Schema of the PostgreSQL database
 
-## Associations (ignore the data in here for now, it's from my Wallpapr DB. Edit it later as a group)
+![Untitled (1)](https://user-images.githubusercontent.com/97649189/169668000-658d2418-8935-48e3-a4e3-b3985f37e664.png)
+
+## Associations ()
 
 ``` diff
 
@@ -90,5 +92,4 @@ Schema of the PostgreSQL database
 | url           | string       | not null  |
 
 * `spotId` references `Spots` table
-![Untitled (1)](https://user-images.githubusercontent.com/97649189/169668000-658d2418-8935-48e3-a4e3-b3985f37e664.png)
 
