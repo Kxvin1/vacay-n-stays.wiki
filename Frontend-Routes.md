@@ -42,8 +42,8 @@ User can Edit and Delete their Bookings. Shows their upcoming and past Bookings.
 ```
 
 ## `/search`
-### The Logged In User's Profile Page
+### The User's Search Page
 
 ```
-View Search Results
+View Search Results. Will show a big map showing all results that met the search criteria
 ```
