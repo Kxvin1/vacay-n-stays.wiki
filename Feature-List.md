@@ -30,13 +30,13 @@
   - Search for images by XYZ (location? tags? something else?)
 
 ## 6. Google Maps API
+  - View Vacation Spots on a Map
+  - Will auto generate nearby accommodations when a Vacation Spot is created
 
 ## 7. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
-- Read: Users will have their own profile page with their Vacation Spots listed
+- Read: Users will have their own profile page with their Vacation Spots listed where they can Edit or Delete Spots they have created
 
-- Update: Users can Edit any Spots they've created (note: this is part of the Spots CRUD)
-- Delete: Users can Delete any Spots they've created (note: this is part of the Spots CRUD)
 
 # Bonus
 
