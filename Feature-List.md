@@ -3,9 +3,11 @@
 ## 1. New account creation, log in, log out, and demo login
 - Users can sign up, log in, and log out
 - Users can use a demo log in to try the site
-- Logged-in users are redirected to the Discover page
-- Logged out users are redirected to the Splash page
-  - Users that aren't logged in can only access the Splash page that contains the Login/Sign up features
+- Logged out users are redirected to the Main Page
+- Users that aren't logged in can't: 
+  - Create/Update/Delete Vacation Spots
+  - Create/Update/Delete Bookings
+  - Create/Update/Delete Reviews
 
 ## 2. Spots (Full CRUD)
 - Create: Users can add Vacation Spots -- upon creation, each Vacation Spot will automatically generate nearby accommodations (hotels only? what's the radius?) 
