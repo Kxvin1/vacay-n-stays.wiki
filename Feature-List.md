@@ -44,3 +44,6 @@
 
 ### - AWS S3
   - AWS Upload for Vacation Spots Images
+
+### - Profiles
+  - Users can view other members' Profiles
