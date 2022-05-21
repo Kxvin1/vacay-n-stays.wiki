@@ -90,6 +90,5 @@ Schema of the PostgreSQL database
 | url           | string       | not null  |
 
 * `spotId` references `Spots` table
-![db_vacay_1](https://user-images.githubusercontent.com/97649189/169667650-227c5907-82a7-43d5-8f73-27560fdffa86.png)
 ![Untitled (1)](https://user-images.githubusercontent.com/97649189/169668000-658d2418-8935-48e3-a4e3-b3985f37e664.png)
 
