@@ -53,6 +53,31 @@
   - I would like to be able to Delete my Vacation Spots on my Profile Page
 
 
+## Bookings
+
+### Create
+
+- As a logged in user, I want to be able to create Bookings
+  - I would like a button on the a specific Vacation Spot page that I can click to create a Booking
+    - When I click that button I would like to be taken to a form where I can fill out the details of my Booking
+
+### Read
+
+- As a logged in user, I want to be able to view all the Bookings I have
+  - On my Bookings Page, I would like to see all my upcoming as well as my past Bookings 
+
+### Update
+
+- As a logged in user, I want to be able to edit Bookings I have made
+  - I would like to be able to Edit my Bookings on my Bookings Page
+
+### Delete
+
+- As a logged in user, I want to be able to delete Bookings I have made
+  - I would like to be able to Delete my Bookings on my Bookings Page
+
+
+
 ## Reviews
 
 ### Create
@@ -94,6 +119,7 @@
   - I would like to be able to give it a rating from 1 to 5 stars and that rating persist when I leave the page.
   - I would like to be able to set the movie to one of my Watch Lists and that choice persist when I leave the page.
   - I would like to be able to leave a review on the movie page.
+
 
 ## Landing Page
 
