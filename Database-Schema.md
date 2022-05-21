@@ -2,7 +2,7 @@ Schema of the PostgreSQL database
 
 ![Untitled (1)](https://user-images.githubusercontent.com/97649189/169668000-658d2418-8935-48e3-a4e3-b3985f37e664.png)
 
-## Associations
+## Database Relationships
 
 ``` diff
 
