@@ -12,7 +12,7 @@ List of features needed for the minimum viable product
 List of user stories for each feature
 
 ## [Database Schema](https://github.com/Kxvin1/vacay-n-stays/wiki/Database-Schema)
-Schema of the SQLAlchemy database
+Schema of the PostgreSQL database
 
 ## [Front End Routes](https://github.com/Kxvin1/vacay-n-stays/wiki/Frontend-Routes)
 The different routes a user can navigate to on the website
