@@ -3,11 +3,12 @@
 ## 1. New account creation, log in, log out, and demo login
 - Users can sign up, log in, and log out
 - Users can use a demo log in to try the site
-- Logged out users are redirected to the Main Page that contains all of the Vacation Spots
-- Users that aren't logged in can't: 
+- Logged out users are redirected to the Discover Page that contains all of the Vacation Spots
+- Logged in Users have all functionality but cannot do any of the following: 
   - Create/Update/Delete Vacation Spots
   - Create/Update/Delete Bookings
   - Create/Update/Delete Reviews
+  - Visit their Profile Page (either button won't exist or give them a forbidden 403 error
 
 ## 2. Spots (Full CRUD)
 - Create: Users can add Vacation Spots -- upon creation, each Vacation Spot will automatically generate nearby accommodations (hotels only? what's the radius?) 
