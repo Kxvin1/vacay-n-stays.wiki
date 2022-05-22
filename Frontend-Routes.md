@@ -12,7 +12,7 @@ Splash Page
 Discover Page: Show all Vacation Spots
 
 CRUD Functionality Here: 
-  - View/Read: Spots
+  - Read: Spots
 ```
 
 ## `/spots/:spotId`
