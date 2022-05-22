@@ -32,7 +32,7 @@
 ## 5. Google Maps API
   - When created each spot will generate a view of the Vacation Spot on Google maps
 
-### 6. Search for Vacation Spots
+## 6. Search for Vacation Spots
   - Search for Spots by XYZ (state? city? something else?)
 
 ## 7. Profile (Create and Read Only) 
