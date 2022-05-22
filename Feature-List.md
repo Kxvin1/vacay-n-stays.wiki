@@ -12,7 +12,7 @@
 
 ## 2. Spots (Full CRUD)
 - Create: Users can add Vacation Spots -- either a Home or a Hotel
-- Read: Users can view Spots. Logged in Users will have a "Your Spots" page that shows all their Spots on a Map
+- Read: Users can view Spots. Logged in Users will have a "Your Spots" page that shows all their created Spots on a Map
 - Update: Users can edit Vacation Spots they've made. This will be done on the user's "Your Spots" page
 - Delete: Users can delete Vacation Spots they've made. This will be done on the user's "Your Spots" page
 
