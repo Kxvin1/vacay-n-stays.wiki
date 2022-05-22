@@ -3,7 +3,7 @@
 ## 1. New account creation, log in, log out, and demo login
 - Users can sign up, log in, and log out
 - Users can use a demo log in to try the site
-- Logged out users are redirected to the Discover Page that contains all of the Vacation Spots
+- When logging out, users are redirected to the Discover Page that contains all of the Vacation Spots
 - Logged out users have all functionality but cannot do any of the following: 
   - Create/Update/Delete Vacation Spots
   - Create/Read/Update/Delete Bookings
