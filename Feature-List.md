@@ -32,15 +32,15 @@
 ## 5. Google Maps API
   - When created each spot will generate a view of the Vacation Spot on Google maps
 
-## 6. Profile (Create and Read Only) 
+### 6. Search for Vacation Spots
+  - Search for Spots by XYZ (state? city? something else?)
+
+## 7. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
 - Read: Users will have their own profile page with their Vacation Spots listed where they can Edit or Delete Spots they have created
 
 
 # Bonus
-
-### - Search 
-  - Search for images by XYZ (state? city? something else?)
 
 ### - AWS S3
   - AWS Upload for Vacation Spots Images
