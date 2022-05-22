@@ -37,5 +37,5 @@ User can Edit and Delete their Bookings. Shows their upcoming and past Bookings.
 ## The User's Search Results Page
 
 ```
-View Search Results. Will show a big map showing and all results that met the search criteria
+View Search Results. Will show a big map and all results that met the search criteria
 ```
