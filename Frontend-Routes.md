@@ -1,15 +1,8 @@
 ## `/`
-## Homepage
+## Home page
 
 ```
-Splash Page 
-```
-
-## `/discover`
-## Discover
-
-```
-Discover Page: Show all Vacation Spots
+Home Page: Show all Vacation Spots
 
 CRUD Functionality Here: 
   - Read: Spots
