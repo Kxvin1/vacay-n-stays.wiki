@@ -22,8 +22,8 @@ CRUD Functionality Here:
 Create a Booking, Read and Create, Update, and Delete Vacation Spot Reviews
 
 CRUD Functionality Here: 
-  - Read: Specific Spot
-  - Create/Read/Update/Delete: Review (if they wrote it)
+  - Read: Specific Vacation Spot
+  - Create/Read/Update/Delete: Review (if they are logged in and created it)
   - Create: Booking (if they are logged in)
 ```
 
