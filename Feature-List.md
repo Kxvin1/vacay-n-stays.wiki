@@ -6,7 +6,7 @@
 - Logged out users are redirected to the Discover Page that contains all of the Vacation Spots
 - Logged out Users have all functionality but cannot do any of the following: 
   - Create/Update/Delete Vacation Spots
-  - Create/Update/Delete Bookings
+  - Create/Read/Update/Delete Bookings
   - Create/Update/Delete Reviews
   - Visit their Profile Page (either button won't exist or give them a forbidden 403 error
 
