@@ -5,11 +5,11 @@
 Splash Page 
 ```
 
-## `/discover` 
-### Discover
+## `/discover` or `/spots`
+### Discover or Spots
 
 ```
-Discover Page: Show all Vacation Spots
+Discover (or Spots) Page: Show all Vacation Spots
 ```
 
 ## `/spots/:spotId`
