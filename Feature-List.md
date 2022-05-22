@@ -37,7 +37,7 @@
 
 ## 7. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
-- Read: Users will have their own profile page with their Vacation Spots listed where they can Edit or Delete Spots they have created
+- Read: Users will have their own profile page with their Vacation Spots listed where they can Read and Edit or Delete Spots they have created
 
 
 # Bonus
