@@ -10,13 +10,21 @@ Splash Page
 
 ```
 Discover Page: Show all Vacation Spots
+
+CRUD Functionality Here: 
+  - View/Read: Spots
 ```
 
 ## `/spots/:spotId`
 ## Single Vacation Spot Page
 
 ```
-Create a Booking, Read and Create Vacation Spot Reviews
+Create a Booking, Read and Create, Update, and Delete Vacation Spot Reviews
+
+CRUD Functionality Here: 
+  - Read: Specific Spot
+  - Create/Read/Update/Delete: Review (if they wrote it)
+  - Create: Booking (if they are logged in)
 ```
 
 ## `/your-spots`
@@ -24,6 +32,9 @@ Create a Booking, Read and Create Vacation Spot Reviews
 
 ```
 User can Edit and Delete their Vacation Spots. Shows a map of their Spots. Users cannot view other profiles, which is why this page has no ID in the URL (can be a bonus feature if we want).
+
+CRUD Functionality Here: 
+  - Create/Read/Update/Delete: The User's Created Vacation Spots
 ```
 
 ## `/bookings`
@@ -31,6 +42,9 @@ User can Edit and Delete their Vacation Spots. Shows a map of their Spots. Users
 
 ```
 User can Edit and Delete their Bookings. Shows their upcoming and past Bookings.
+
+CRUD Functionality Here: 
+  - Read/Update/Delete: The User's Bookings
 ```
 
 ## `/search`
@@ -38,4 +52,7 @@ User can Edit and Delete their Bookings. Shows their upcoming and past Bookings.
 
 ```
 View Search Results. Will show a big map and all results that met the search criteria
+
+CRUD Functionality Here: 
+  - Read: Spots
 ```
