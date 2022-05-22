@@ -33,7 +33,7 @@
   - When created each spot will generate a view of the Vacation Spot on Google maps
 
 ## 6. Search for Vacation Spots
-  - Search for Spots by XYZ (state? city? something else?)
+  - Search for Spots by City and State
 
 ## 7. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
