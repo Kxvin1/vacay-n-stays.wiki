@@ -29,18 +29,18 @@
   - Update (edit) a review they've left (including star ratings) on a Specific Vacation Spot Page
   - Delete a review they have made on a Specific Vacation Spot Page
 
-## 5. Search 
-  - Search for images by XYZ (state? city? something else?)
-
-## 6. Google Maps API
+## 5. Google Maps API
   - When created each spot will generate a view of the Vacation Spot on Google maps
 
-## 7. Profile (Create and Read Only) 
+## 6. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
 - Read: Users will have their own profile page with their Vacation Spots listed where they can Edit or Delete Spots they have created
 
 
 # Bonus
+
+### - Search 
+  - Search for images by XYZ (state? city? something else?)
 
 ### - AWS S3
   - AWS Upload for Vacation Spots Images
