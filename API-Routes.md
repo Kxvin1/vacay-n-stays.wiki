@@ -1,5 +1,5 @@
 ## Spots
-- All users can view spots. Logged in Users can create, read, update, and delete their spots
+- All users can view spots. Logged in Users can create, read, update, and delete their Spots
   - `GET /spots`
   - `POST /spots`
   - `PUT /spots/:spotId`
@@ -7,7 +7,7 @@
 
 
 ## Bookings
-- A logged in user can create, read, update, and delete a bookings they have
+- A logged in user can create, read, update, and delete their Bookings
   - `GET /bookings`
   - `POST /bookings`
   - `PUT /bookings`
