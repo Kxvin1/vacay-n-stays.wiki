@@ -19,15 +19,15 @@
 ## 3. Bookings (Full CRUD)
 - Create: Users can create a booking to a Vacation Spot
 - Read: Users can see the bookings they have scheduled and also past bookings
-- Update: Users can edit a booking by changing the date (if it has not occurred yet) -- optional?
-- Delete: Users can delete a booking (if it has not occurred yet)
+- Update: Users can edit a booking by changing the date. This will be done on the user's "Your Bookings" page (if it has not occurred yet). -- (Is Update CRUD optional for Bookings?)
+- Delete: Users can delete a booking (if it has not occurred yet). This will be done on the user's "Your Bookings" page
 
 ## 4. Reviews (Full CRUD)
 - Users can:
   - Read (get/view) all comments on a Vacation Spot's page (including their own)
-  - Create (add) a review on a Vacation Spot with clickable Stars that avg out 
-  - Update (edit) a review they've left (including star ratings) on a Vacation Spot
-  - Delete a review they have made on a Vacation Spot
+  - Create (add) a review on a Vacation Spot on Specific Vacation Spot's Page with clickable Stars that avg out 
+  - Update (edit) a review they've left (including star ratings) on a Specific Vacation Spot Page
+  - Delete a review they have made on a Specific Vacation Spot Page
 
 ## 5. Search 
   - Search for images by XYZ (state? city? something else?)
