@@ -5,14 +5,6 @@
 Splash Page 
 ```
 
-## `/bookings`
-### Bookings
-
-```
-Bookings Page: View your past and upcoming bookings
-```
-
-
 ## `/discover` 
 ### Discover
 
