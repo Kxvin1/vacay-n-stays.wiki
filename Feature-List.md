@@ -4,7 +4,7 @@
 - Users can sign up, log in, and log out
 - Users can use a demo log in to try the site
 - Logged out users are redirected to the Discover Page that contains all of the Vacation Spots
-- Logged in Users have all functionality but cannot do any of the following: 
+- Logged out Users have all functionality but cannot do any of the following: 
   - Create/Update/Delete Vacation Spots
   - Create/Update/Delete Bookings
   - Create/Update/Delete Reviews
