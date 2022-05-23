@@ -1,18 +1,25 @@
 Schema of the PostgreSQL database
 
-![Untitled (1)](https://user-images.githubusercontent.com/97649189/169668000-658d2418-8935-48e3-a4e3-b3985f37e664.png)
+![db_diagram_vacay](https://user-images.githubusercontent.com/97649189/169919987-d3847518-f11a-489b-ba88-90c4f917de22.png)
 
 ## Database Relationships
 
 ``` diff
-
 + Users Table
   - One to Many: User hasMany Spots (fk: userId)
+  - One to Many: User hasMany Bookings (fk: userId)
+  - One to Many: User hasMany Reviews (fk: userId)
+  - One to Many: User hasMany Wishlist (fk: userId)
+
++ Wishlist Table
+  - One to Many: Wishlist belongsTo Spots (fk: spotId)
+  - One to Many: Wishlist belongsTo Users (fk: userId)
   - One to Many: User hasMany Bookings (fk: userId)
   - One to Many: User hasMany Reviews (fk: userId)
 
 + Spots Table
   - Many to One: Spots belongsTo User (fk: userId)
+  - Many to One: Spot hasMany Wishlist (fk : spotId)
   - One to Many: Spot hasMany Images (fk: spotId)
   - One to Many: Spot hasMany Bookings (fk: spotId)
   - One to Many: Spot hasMany Reviews (fk: spotId)
