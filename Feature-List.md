@@ -47,7 +47,7 @@
 
 ### - Host Profile on Specific Spot Page
 
-### - Wishlist
+### - Wishlist (requires a new table)
 
 ### - Categories
   - Different categories for Spots (might require tags column in spots table)
