@@ -45,5 +45,8 @@
 ### - AWS S3
   - AWS Upload for Spots Images
 
+### - Categories
+  - Different categories for Spots
+
 ### - Profiles
   - Users can view other members' Profiles
