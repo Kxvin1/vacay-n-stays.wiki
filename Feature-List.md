@@ -16,6 +16,9 @@
 - Update: Users can edit Spots they've made. This will be done on the user's "Your Spots" page
 - Delete: Users can delete Spots they've made. This will be done on the user's "Your Spots" page
 
+- Google Maps API
+  - When created each spot will generate a view of the Spot on Google maps
+
 ## 3. Bookings (Full CRUD)
 - Create: Users can create a booking to a Spot
 - Read: Users can see the bookings they have scheduled and also past bookings
@@ -29,13 +32,10 @@
   - Update (edit) a review they've left (including star ratings) on a Specific Spot Page
   - Delete a review they have made on a Specific Spot Page
 
-## 5. Google Maps API
-  - When created each spot will generate a view of the Spot on Google maps
-
-## 6. Search for Spots
+## 5. Search for Spots
   - Search for Spots by City and State
 
-## 7. Profile (Create and Read Only) 
+## 6. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
 - Read: Users will have their own profile page with their Spots listed where they can Read and Edit or Delete Spots they have created
 
