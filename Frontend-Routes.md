@@ -2,7 +2,7 @@
 ## Home page
 
 ```
-Home Page: Show all Vacation Spots
+Home Page: Show all Spots
 
 CRUD Functionality Here: 
   - Read: Spots
@@ -13,13 +13,13 @@ Layout example
 ![](https://i.imgur.com/elykmrq.jpeg)
 
 ## `/spots/:spotId`
-## Single Vacation Spot Page
+## Single Spot Page
 
 ```
-Create a Booking, Read and Create, Update, and Delete Vacation Spot Reviews
+Create a Booking, Read and Create, Update, and Delete Spot Reviews
 
 CRUD Functionality Here: 
-  - Read: Specific Vacation Spot
+  - Read: Specific Spot
   - Create/Read/Update/Delete: Review (if they are logged in and created it)
   - Create: Booking (if they are logged in)
 ```
@@ -28,10 +28,10 @@ CRUD Functionality Here:
 ## The Logged In User's "Profile" Page
 
 ```
-User can Edit and Delete their Vacation Spots. Shows a map of their Spots. Users cannot view other profiles, which is why this page has no ID in the URL (can be a bonus feature if we want).
+User can Edit and Delete their Spots. Shows a map of their Spots. Users cannot view other profiles, which is why this page has no ID in the URL (can be a bonus feature if we want).
 
 CRUD Functionality Here: 
-  - Create/Read/Update/Delete: The User's Created Vacation Spots
+  - Create/Read/Update/Delete: The User's Created Spots
 ```
 
 ## `/bookings`
