@@ -19,10 +19,9 @@
 - Google Maps API
   - When created each spot will generate a view of the Spot on Google maps
 
-## 3. Bookings (Full CRUD)
+## 3. Bookings (CRD)
 - Create: Users can create a booking to a Spot
 - Read: Users can see the bookings they have scheduled and also past bookings
-- Update: Users can edit a booking by changing the date. This will be done on the user's "Your Bookings" page (if it has not occurred yet). -- (Is Update CRUD optional for Bookings?)
 - Delete: Users can delete a booking (if it has not occurred yet). This will be done on the user's "Your Bookings" page
 
 - Google Maps API
