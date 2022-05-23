@@ -52,3 +52,9 @@ View Search Results. Will show a big map and all results that met the search cri
 CRUD Functionality Here: 
   - Read: Spots
 ```
+
+## `/page-not-found`
+## 404 Page
+
+If a user navigates to a page that doesn't exist, display this:
+![](https://i.imgur.com/IwER69b.png)
