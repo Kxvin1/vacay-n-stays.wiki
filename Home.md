@@ -2,7 +2,7 @@
 
 This will be based off of [AirBnB](https://airbnb.com/).
 
-Vacay N Stays is a place where for travelers to visit top travel destinations by booking a stay at a hotel near one of the many destination spots on the website. Users can also leave reviews for each spot.
+Vacay N Stays is a place where for travelers to visit <group decision on what Spots are> by booking a stay at a one of the many <group decision on what Spots are> on the website. Users can also leave reviews for each Spot.
 
 
 ## [Feature List](https://github.com/Kxvin1/vacay-n-stays/wiki/Feature-List)
