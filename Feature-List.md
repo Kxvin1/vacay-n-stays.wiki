@@ -52,15 +52,17 @@
   - AWS Upload for Spots Images
 
 ### - Review rating on splash/search page results
+  - On the bottom right corner of an image on the splash/search page, the average rating for that Spot will show
 
 ### - Host Profile on Specific Spot Page
+  - Clickable host Profile for the owner of a Spot when viewing a Spot
 
-### - Wishlist (requires a new table)
+### - Wishlist
+  - Users can favorite a Spot which will be added to their Wishlist
 
 ### - Categories
-  - Different categories for Spots (might require tags column in spots table)
-
-### - Infinite scroll on Splash Page
+  - Different categories for Spots (requires 'tags' column in spots table)
+  - This will be added to Search feature
 
 ### - Profiles
   - Users can view other members' Profiles
