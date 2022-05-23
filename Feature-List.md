@@ -46,7 +46,7 @@
   - AWS Upload for Spots Images
 
 ### - Categories
-  - Different categories for Spots
+  - Different categories for Spots (might require tags column in spots table)
 
 ### - Profiles
   - Users can view other members' Profiles
