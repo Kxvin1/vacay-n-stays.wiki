@@ -45,6 +45,8 @@
 ### - AWS S3
   - AWS Upload for Spots Images
 
+### - Host Profile on Specific Spot Page
+
 ### - Categories
   - Different categories for Spots (might require tags column in spots table)
 
