@@ -50,5 +50,7 @@
 ### - Categories
   - Different categories for Spots (might require tags column in spots table)
 
+### - Infinite scroll on Splash Page
+
 ### - Profiles
   - Users can view other members' Profiles
