@@ -25,6 +25,9 @@
 - Update: Users can edit a booking by changing the date. This will be done on the user's "Your Bookings" page (if it has not occurred yet). -- (Is Update CRUD optional for Bookings?)
 - Delete: Users can delete a booking (if it has not occurred yet). This will be done on the user's "Your Bookings" page
 
+- Google Maps API
+  - When created each spot will generate a view of the Spot on Google maps
+
 ## 4. Reviews (Full CRUD)
 - Users can:
   - Read (get/view) all comments on a specific Spot's page (including their own)
@@ -34,6 +37,9 @@
 
 ## 5. Search for Spots
   - Search for Spots by City and State
+
+  - Google Maps API
+    - When created each spot will generate a view of the Spot on Google maps
 
 ## 6. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
