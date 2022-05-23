@@ -19,6 +19,13 @@
 - Google Maps API
   - When created each spot will generate a view of the Spot on Google maps
 
+### Bonus
+
+- S3 upload for spot images
+- Clickable host Profile
+- Wishlist
+  - Users can heart/favorite a Spot which will add it to their Wishlist page
+
 ## 3. Bookings (CRD)
 - Create: Users can create a booking to a Spot
 - Read: Users can see the bookings they have scheduled and also past bookings
@@ -34,34 +41,22 @@
   - Update (edit) a review they've left (including star ratings) on a Specific Spot Page
   - Delete a review they have made on a Specific Spot Page
 
+### Bonus
+
+- Review rating on splash/search page results
+- On the bottom right corner of an image on the splash/search page, the average rating for that Spot will show
+
 ## 5. Search for Spots
   - Search for Spots by City and State
 
   - Google Maps API
     - When created each spot will generate a view of the search results on Google maps
 
+### Bonus
+- Categories
+- Different categories for Spots (requires 'tags' column in spots table)
+- This will be added to Search feature
+
 ## 6. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
 - Read: Users will have their own profile page with their Spots listed where they can Read and Edit or Delete Spots they have created
-
-
-# Bonus Features
-
-### - AWS S3
-  - AWS Upload for Spots Images when creating a Spot
-
-### - Review rating on splash/search page results
-  - On the bottom right corner of an image on the splash/search page, the average rating for that Spot will show
-
-### - Host Profile on Specific Spot Page
-  - Clickable host Profile for the owner of a Spot when viewing a specific Spot
-
-### - Wishlist
-  - Users can heart/favorite a Spot which will add it to their Wishlist page
-
-### - Categories
-  - Different categories for Spots (requires 'tags' column in spots table)
-  - This will be added to Search feature
-
-### - Profiles
-  - Users can view other members' Profiles which will display all that Profile's created Spots
