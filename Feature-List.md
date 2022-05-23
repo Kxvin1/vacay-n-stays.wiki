@@ -46,23 +46,23 @@
 - Read: Users will have their own profile page with their Spots listed where they can Read and Edit or Delete Spots they have created
 
 
-# Bonus
+# Bonus Features
 
 ### - AWS S3
-  - AWS Upload for Spots Images
+  - AWS Upload for Spots Images when creating a Spot
 
 ### - Review rating on splash/search page results
   - On the bottom right corner of an image on the splash/search page, the average rating for that Spot will show
 
 ### - Host Profile on Specific Spot Page
-  - Clickable host Profile for the owner of a Spot when viewing a Spot
+  - Clickable host Profile for the owner of a Spot when viewing a specific Spot
 
 ### - Wishlist
-  - Users can favorite a Spot which will be added to their Wishlist
+  - Users can heart/favorite a Spot which will add it to their Wishlist page
 
 ### - Categories
   - Different categories for Spots (requires 'tags' column in spots table)
   - This will be added to Search feature
 
 ### - Profiles
-  - Users can view other members' Profiles
+  - Users can view other members' Profiles which will display all that Profile's created Spots
