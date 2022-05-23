@@ -7,11 +7,10 @@
 
 
 ## Bookings
-- A logged in user can create, read, update, or delete their Bookings
+- A logged in user can create, read, or delete their Bookings
 - Users can only view their own Bookings and cannot view other users' Bookings
   - `GET /bookings`
   - `POST /bookings`
-  - `PUT /bookings`
   - `DELETE /bookings`
 
 ## Reviews
