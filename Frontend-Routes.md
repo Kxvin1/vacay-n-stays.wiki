@@ -8,6 +8,10 @@ CRUD Functionality Here:
   - Read: Spots
 ```
 
+Layout example
+
+![](https://i.imgur.com/elykmrq.jpeg)
+
 ## `/spots/:spotId`
 ## Single Vacation Spot Page
 
