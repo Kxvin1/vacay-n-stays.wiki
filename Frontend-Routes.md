@@ -41,7 +41,7 @@ CRUD Functionality Here:
 User can Edit and Delete their Bookings. Shows their upcoming and past Bookings.
 
 CRUD Functionality Here: 
-  - Read/Update/Delete: The User's Bookings
+  - Read/Delete: The User's Bookings
 ```
 If user has no upcoming bookings, display something like this
 
