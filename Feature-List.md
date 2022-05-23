@@ -26,7 +26,7 @@
 - Delete: Users can delete a booking (if it has not occurred yet). This will be done on the user's "Your Bookings" page
 
 - Google Maps API
-  - When created each spot will generate a view of the Spot on Google maps
+  - When created each spot will generate a view of the Spots of all Bookings on Google maps
 
 ## 4. Reviews (Full CRUD)
 - Users can:
@@ -39,7 +39,7 @@
   - Search for Spots by City and State
 
   - Google Maps API
-    - When created each spot will generate a view of the Spot on Google maps
+    - When created each spot will generate a view of the search results on Google maps
 
 ## 6. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
