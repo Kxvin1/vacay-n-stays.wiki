@@ -45,6 +45,8 @@
 ### - AWS S3
   - AWS Upload for Spots Images
 
+### - Review rating on splash/search page results
+
 ### - Host Profile on Specific Spot Page
 
 ### - Wishlist (requires a new table)
