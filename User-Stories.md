@@ -35,24 +35,24 @@
 
 ### Create
 
-- As a logged in user, I want to be able to add Vacation Spots
-  - I would like a button on the Nav Bar that I can click to add a Vacation Spot
-    - When I click that button I would like to be taken to a form where I can fill out the details of the Vacation Spot
+- As a logged in user, I want to be able to add Spots
+  - I would like a button on the Nav Bar that I can click to add a Spot
+    - When I click that button I would like to be taken to a form where I can fill out the details of the Spot
 
 ### Read
 
-- As a logged in user, I want to be able to view all the Vacation Spots I have created
-  - On my Profile Page, I would like to see all the Vacation Spots I've created
+- As a logged in user, I want to be able to view all the Spots I have created
+  - On my Profile Page, I would like to see all the Spots I've created
 
 ### Update
 
-- As a logged in user, I want to be able to edit Vacation Spots I have made
-  - I would like to be able to Edit my Vacation Spots on my Profile Page
+- As a logged in user, I want to be able to edit Spots I have made
+  - I would like to be able to Edit my Spots on my Profile Page
 
 ### Delete
 
-- As a logged in user, I want to be able to delete Vacation Spots I have made
-  - I would like to be able to Delete my Vacation Spots on my Profile Page
+- As a logged in user, I want to be able to delete Spots I have made
+  - I would like to be able to Delete my Spots on my Profile Page
 
 
 # Bookings
@@ -60,7 +60,7 @@
 ### Create
 
 - As a logged in user, I want to be able to create Bookings
-  - I would like a button on the a specific Vacation Spot page that I can click to create a Booking
+  - I would like a button on the a specific Spot page that I can click to create a Booking
     - When I click that button I would like to be taken to a form where I can fill out the details of my Booking
 
 ### Read
@@ -84,29 +84,29 @@
 
 ### Create
 
-- As a logged in user, I want to be able to leave Reviews for Vacation Spots
-  - I would like to be able to leave a Review on specific Vacation Spot page
+- As a logged in user, I want to be able to leave Reviews for Spots
+  - I would like to be able to leave a Review on a specific Spot page
     - There should be a text box to leave my written Review and clickable Star Rating buttons for my numeric Review
 
 ### Read
 
-- As a logged in user, I want to be able to see all the Reviews for a Vacation Spot
-  - On a Vacation Spot Page, I would like to see all Reviews 
+- As a logged in user, I want to be able to see all the Reviews for a Spot
+  - On a specific Spot Page, I would like to see all Reviews 
 
 ### Update
 
 - As a logged in user, I want to be able to edit Reviews I have made
-  - I would like to be able to Edit my Review on a specific Vacation Spot Page
+  - I would like to be able to Edit my Review on a specific Spot Page
 
 ### Delete
 
 - As a logged in user, I want to be able to delete Reviews I have made
-  - I would like to be able to delete my Review on a specific Vacation Spot Page
+  - I would like to be able to delete my Review on a specific  Spot Page
 
 # Browse
 
-- As a logged in or logged out user, I want to be able to see all possible Vacation Spots
+- As a logged in or logged out user, I want to be able to see all possible Spots
 
 # Search
 
- - As a logged in user, I would like to be able to search for Vacation Spots on any page
+ - As a logged in user, I would like to be able to search for Spots on the Navigation Bar on any page
