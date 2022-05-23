@@ -39,6 +39,9 @@ User can Edit and Delete their Bookings. Shows their upcoming and past Bookings.
 CRUD Functionality Here: 
   - Read/Update/Delete: The User's Bookings
 ```
+If user has no upcoming trips, display something like this
+
+![](https://i.imgur.com/6yJJ84v.png)
 
 ## `/search`
 ## The User's Search Results Page
