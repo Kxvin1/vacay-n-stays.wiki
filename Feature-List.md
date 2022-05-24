@@ -31,9 +31,6 @@
 - Read: Users can see the bookings they have scheduled and also past bookings
 - Delete: Users can delete a booking (if it has not occurred yet). This will be done on the user's "Your Bookings" page
 
-- Google Maps API
-  - When created each spot will generate a view of the Spots of all Bookings on Google maps
-
 ## 4. Reviews (Full CRUD)
 - Users can:
   - Read (get/view) all comments on a specific Spot's page (including their own)
