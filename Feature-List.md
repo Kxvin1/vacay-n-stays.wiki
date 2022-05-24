@@ -44,7 +44,7 @@
 ### Bonus
 
 - Review rating on splash/search page results
-- On the bottom right corner of an image on the splash/search page, the average rating for that Spot will show
+  - On the bottom right corner of an image on the splash/search page, the average rating for that Spot will show
 
 ## 5. Search for Spots
   - Search for Spots by City and State
