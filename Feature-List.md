@@ -53,9 +53,8 @@
     - When created each spot will generate a view of the search results on Google maps
 
 ### Bonus
-- Categories
+- Search by Categories
   - Different categories for Spots (requires 'tags' column in spots table)
-  - This will be added to Search feature
 
 ## 6. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
