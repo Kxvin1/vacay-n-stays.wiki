@@ -36,23 +36,26 @@
 ### Create
 
 - As a logged in user, I want to be able to add Spots
-  - I would like a button on the Nav Bar that I can click to add a Spot
-    - When I click that button I would like to be taken to a form where I can fill out the details of the Spot
+  - I would like a button on the Nav Bar that allows me to create a spot.
+    - When I click that button I would like to be taken to a form where I can fill out the details of the Spot.
 
 ### Read
 
-- As a logged in user, I want to be able to view all the Spots I have created
-  - On my Profile Page, I would like to see all the Spots I've created
+- As a logged in user, I want to be able to view all the Spots I have created.
+  - On my Profile Page, I would like to see all the Spots I've created.
+   - As a logged in user, I can also view the discover page which has all the spots from other users as well.
 
 ### Update
 
 - As a logged in user, I want to be able to edit Spots I have made
-  - I would like to be able to Edit my Spots on my Profile Page
+  - I would like to be able to Edit my Spots on my Profile Page.
+  - I would like to have a button for my spots that when I click can take me to a form where I can edit the spot I created.
 
 ### Delete
 
 - As a logged in user, I want to be able to delete Spots I have made
-  - I would like to be able to Delete my Spots on my Profile Page
+  - I would like to be able to Delete my Spots on my Profile Page.
+  - I would like to have a button that when clicked on it will ask for confirmation to delete the spots I created.
 
 
 # Bookings
@@ -65,18 +68,15 @@
 
 ### Read
 
-- As a logged in user, I want to be able to view all the Bookings I have
-  - On my Bookings Page, I would like to see all my upcoming as well as my past Bookings 
-
-### Update
-
-- As a logged in user, I want to be able to edit Bookings I have made
-  - I would like to be able to Edit my Bookings on my Bookings Page
+- As a logged in user, I want to be able to view all the Bookings I have.
+  - On my Bookings Page, I would like to see all my upcoming Bookings.
+  - On my Bookings Page, I would like to see all my past as my past Bookings.  
 
 ### Delete
 
-- As a logged in user, I want to be able to delete Bookings I have made
-  - I would like to be able to Delete my Bookings on my Bookings Page
+- As a logged in user, I want to be able to delete Bookings I have made.
+  - I would like to be able to Delete my Bookings on my Bookings Page.
+  - I would like to be shown a button on my Bookings page that has a label called "Delete" which gives me confirmation 
 
 
 
@@ -87,26 +87,32 @@
 - As a logged in user, I want to be able to leave Reviews for Spots
   - I would like to be able to leave a Review on a specific Spot page
     - There should be a text box to leave my written Review and clickable Star Rating buttons for my numeric Review
+    - I would like a feature which shows the number of stars I can put which gets the average.
 
 ### Read
 
 - As a logged in user, I want to be able to see all the Reviews for a Spot
   - On a specific Spot Page, I would like to see all Reviews 
+  - On a specific Spot Page, I would like to visually see my Reviews as stars.
 
 ### Update
 
 - As a logged in user, I want to be able to edit Reviews I have made
   - I would like to be able to Edit my Review on a specific Spot Page
+  - I would like to have a modal that allows me to update the Review.
 
 ### Delete
 
 - As a logged in user, I want to be able to delete Reviews I have made
-  - I would like to be able to delete my Review on a specific  Spot Page
+  - I would like to be able to delete my Review on a specific Spot Page.
+  - I would like to have a button on a Review that I created that allows me to delete.
 
 # Browse
 
-- As a logged in or logged out user, I want to be able to see all possible Spots
+- As a logged in or logged out user, I want to be able to see all possible Spots.
+ - I want to be able to see all the spots that have been created by other users on the browse page.
 
 # Search
 
  - As a logged in user, I would like to be able to search for Spots on the Navigation Bar on any page
+  - After searching for a query, I would like the spots to be displayed underneath the search input.
