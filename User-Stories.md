@@ -38,6 +38,7 @@
 - As a logged in user, I want to be able to add Spots
   - I would like a button on the Nav Bar that allows me to create a spot.
     - When I click that button I would like to be taken to a form where I can fill out the details of the Spot.
+    - When I enter invalid information, I would like to be notified.
 
 ### Read
 
@@ -50,6 +51,7 @@
 - As a logged in user, I want to be able to edit Spots I have made
   - I would like to be able to Edit my Spots on my Profile Page.
   - I would like to have a button for my spots that when I click can take me to a form where I can edit the spot I created.
+  - When I enter invalid information, I would like to be notified.
 
 ### Delete
 
@@ -65,7 +67,7 @@
 - As a logged in user, I want to be able to create Bookings
   - I would like a button on the a specific Spot page that I can click to create a Booking
     - When I click that button I would like to be taken to a form where I can fill out the details of my Booking
-
+    - When I enter invalid information, I would like to be notified.
 ### Read
 
 - As a logged in user, I want to be able to view all the Bookings I have.
@@ -88,7 +90,7 @@
   - I would like to be able to leave a Review on a specific Spot page
     - There should be a text box to leave my written Review and clickable Star Rating buttons for my numeric Review
     - I would like a feature which shows the number of stars I can put which gets the average.
-
+    - When I enter invalid information, I would like to be notified.
 ### Read
 
 - As a logged in user, I want to be able to see all the Reviews for a Spot
@@ -100,6 +102,7 @@
 - As a logged in user, I want to be able to edit Reviews I have made
   - I would like to be able to Edit my Review on a specific Spot Page
   - I would like to have a modal that allows me to update the Review.
+   - When I enter invalid information, I would like to be notified.
 
 ### Delete
 
