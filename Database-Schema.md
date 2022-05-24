@@ -11,18 +11,17 @@ Schema of the PostgreSQL database
   - One to Many: User hasMany Reviews (fk: userId)
   - One to Many: User hasMany Wishlist (fk: userId)
 
-+ Wishlist Table
-  - One to Many: Wishlist belongsTo Spots (fk: spotId)
-  - One to Many: Wishlist belongsTo Users (fk: userId)
-  - One to Many: User hasMany Bookings (fk: userId)
-  - One to Many: User hasMany Reviews (fk: userId)
+- Wishlist Table
+  - Users_Spots Join Table
+  - Many to Many: Wishlist belongsTo Users (fk: userId)
+  - Many to Many: Wishlist belongsTo Spots (fk: spotId)
 
 + Spots Table
   - Many to One: Spots belongsTo User (fk: userId)
-  - Many to One: Spot hasMany Wishlist (fk : spotId)
   - One to Many: Spot hasMany Images (fk: spotId)
   - One to Many: Spot hasMany Bookings (fk: spotId)
   - One to Many: Spot hasMany Reviews (fk: spotId)
+  - One to Many: Spot hasMany Wishlist (fk: spotId)
 
 + Bookings Table
   - Many to One: Bookings belongsTo User (fk: userId)
