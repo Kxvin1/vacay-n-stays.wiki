@@ -31,6 +31,8 @@
     - I can log out of my account and be redirected to the homepage
       - So that I can easily log out and keep my information secure.
 
+***
+
 # Spots
 
 ### Create
@@ -59,6 +61,7 @@
   - I would like to be able to Delete my Spots on my Profile Page.
   - I would like to have a button that when clicked on it will ask for confirmation to delete the spots I created.
 
+***
 
 # Bookings
 
@@ -80,7 +83,7 @@
   - I would like to be able to Delete my Bookings on my Bookings Page.
   - I would like to be shown a button on my Bookings page that has a label called "Delete" which gives me confirmation 
 
-
+***
 
 # Reviews
 
@@ -110,10 +113,14 @@
   - I would like to be able to delete my Review on a specific Spot Page.
   - I would like to have a button on a Review that I created that allows me to delete.
 
+***
+
 # Browse
 
 - As a logged in or logged out user, I want to be able to see all possible Spots.
  - I want to be able to see all the spots that have been created by other users on the browse page.
+
+***
 
 # Search
 
