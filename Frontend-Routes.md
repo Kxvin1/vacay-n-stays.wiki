@@ -12,6 +12,8 @@ Layout example
 
 ![](https://i.imgur.com/elykmrq.jpeg)
 
+***
+
 ## `/spots/:spotId`
 ## Single Spot Page
 
@@ -24,6 +26,8 @@ CRUD Functionality Here:
   - Create: Booking (if they are logged in)
 ```
 
+***
+
 ## `/your-spots`
 ## The Logged In User's "Profile" Page
 
@@ -33,6 +37,8 @@ User can Edit and Delete their Spots. Shows a map of their Spots. Users cannot v
 CRUD Functionality Here: 
   - Create/Read/Update/Delete: The User's Created Spots
 ```
+
+***
 
 ## `/bookings`
 ## The Logged In User's Bookings Page
@@ -47,6 +53,8 @@ If user has no upcoming bookings, display something like this
 
 ![](https://i.imgur.com/6yJJ84v.png)
 
+***
+
 ## `/search`
 ## The User's Search Results Page
 
@@ -56,6 +64,8 @@ View Search Results. Will show a big map and all results that met the search cri
 CRUD Functionality Here: 
   - Read: Spots
 ```
+
+***
 
 ## `/page-not-found`
 ## 404 Page
