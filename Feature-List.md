@@ -10,6 +10,9 @@
   - Create/Update/Delete Reviews
   - Visit their Profile Page (either button won't exist or give them a forbidden 403 error
 
+***
+
+
 ## 2. Spots (Full CRUD)
 - Create: Users can add Spots
 - Read: Users can view Spots. Logged in Users will have a "Your Spots" page that shows all their created Spots on a Map
@@ -26,10 +29,14 @@
 - Wishlist
   - Users can heart/favorite a Spot which will add it to their Wishlist page
 
+***
+
 ## 3. Bookings (CRD)
 - Create: Users can create a booking to a Spot
 - Read: Users can see the bookings they have scheduled and also past bookings
 - Delete: Users can delete a booking (if it has not occurred yet). This will be done on the user's "Your Bookings" page
+
+***
 
 ## 4. Reviews (Full CRUD)
 - Users can:
@@ -43,6 +50,8 @@
 - Review rating on splash/search page results
   - On the bottom right corner of an image on the splash/search page, the average rating for that Spot will show
 
+***
+
 ## 5. Search for Spots
   - Search for Spots by City and State
 
@@ -52,6 +61,8 @@
 ### Bonus
 - Search by Categories
   - Different categories for Spots (requires 'tags' column in spots table)
+
+***
 
 ## 6. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
