@@ -2,6 +2,8 @@ Schema of the PostgreSQL database
 
 ![db_diagram_vacay](https://user-images.githubusercontent.com/97649189/169919987-d3847518-f11a-489b-ba88-90c4f917de22.png)
 
+***
+
 ## Database Relationships
 
 ``` diff
@@ -36,6 +38,8 @@ Schema of the PostgreSQL database
 
 ```
 
+***
+
 ## `Users table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----: |
@@ -47,6 +51,8 @@ Schema of the PostgreSQL database
 
 * username, `unique: true`
 * email, `unique: true`
+
+***
 
 ## `Spots table`
 | column names  | data type     | details|
@@ -65,6 +71,8 @@ Schema of the PostgreSQL database
 
 * `userId` references `Users` table
 
+***
+
 ## `Bookings table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
@@ -76,6 +84,8 @@ Schema of the PostgreSQL database
 
 * `userId` references `Users` table
 * `spotId` references `Spots` table
+
+***
 
 ## `Reviews table`
 | column names  | data type     | details|
@@ -91,6 +101,8 @@ Schema of the PostgreSQL database
 * `userId` references `Users` table
 * `spotId` references `Spots` table
 
+***
+
 ## `Images table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
@@ -99,6 +111,8 @@ Schema of the PostgreSQL database
 | url           | string       | not null  |
 
 * `spotId` references `Spots` table
+
+***
 
 ## `Wishlists table`
 | column names  | data type     | details|
