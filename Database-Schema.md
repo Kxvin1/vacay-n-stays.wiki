@@ -100,3 +100,11 @@ Schema of the PostgreSQL database
 
 * `spotId` references `Spots` table
 
+## `Wishlists table`
+| column names  | data type     | details|
+| ------------- |:-------------:| -----:|
+| id            | integer       | PK, not null |
+| userId        | integer       | foreign key  |
+| spotId       | integer       | foreign key  |
+* `userId` references `Users` table
+* `spotId` references `Spots` table
