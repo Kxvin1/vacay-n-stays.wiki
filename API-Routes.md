@@ -5,6 +5,7 @@
   - `PUT /spots/:spotId`
   - `DELETE /spots/:spotId`
 
+***
 
 ## Bookings
 - A logged in user can create, read, or delete their Bookings
@@ -12,6 +13,8 @@
   - `GET /bookings`
   - `POST /bookings`
   - `DELETE /bookings`
+
+***
 
 ## Reviews
 - All users can read Reviews. Only logged in Users can create, update, or delete their Reviews
