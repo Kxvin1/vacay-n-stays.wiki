@@ -8,7 +8,7 @@
   - Create/Update/Delete Spots
   - Create/Read/Update/Delete Bookings
   - Create/Update/Delete Reviews
-  - Visit their Profile Page (either button won't exist or give them a forbidden 403 error
+  - Visit their Profile Page (either button won't exist or give them a forbidden 403 error)
 
 ***
 
