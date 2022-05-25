@@ -1,6 +1,6 @@
 Schema of the PostgreSQL database
 
-![Untitled (2)](https://user-images.githubusercontent.com/97649189/170320889-a88d7935-0076-4464-937b-166e5480580b.png)
+![Untitled (3)](https://user-images.githubusercontent.com/97649189/170323427-3c530a7a-b020-47ca-b597-861ac4978a4d.png)
 
 ***
 
