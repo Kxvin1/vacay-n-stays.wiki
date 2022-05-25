@@ -46,6 +46,9 @@ Schema of the PostgreSQL database
 | id            | integer       | PK, not null |
 | first_name    | string(80)    |     not null |
 | last_name    | string(80)    |     not null |
+| address      | string(80)    |     nullable |
+| lat          | decimal       |     nullable |
+| lng          | decimal       |     nullable |
 | email         | string(3, 30)    | unique, not null |
 | hashedPassword| string.binary | unique, not null |
 
