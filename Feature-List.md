@@ -24,7 +24,9 @@
 
 ### Bonus
 
-- S3 upload for spot images
+- S3 upload for spot images (completed)
+- Google Map of the Spot's location on their Spot Details Page (completed)
+- Clickable markers on the Google Map that will display the Spot's price and on click open a small image component showing the Spot's details (completed)
 - Clickable host Profile
 - Wishlist
   - Users can heart/favorite a Spot which will add it to their Wishlist page
@@ -35,6 +37,11 @@
 - Create: Users can create a booking to a Spot
 - Read: Users can see the bookings they have scheduled and also past bookings
 - Delete: Users can delete a booking (if it has not occurred yet). This will be done on the user's "Your Bookings" page
+
+### Bonus
+
+- Users can get directions to their Booking via clicking on a "Get Directions" button on their Bookings page (completed)
+- The Directions page will show them a map of how far the spot is and how long it takes to drive there. (completed)
 
 ***
 
@@ -59,6 +66,7 @@
     - When created each spot will generate a view of the search results on Google maps
 
 ### Bonus
+- Clickable markers on the Google Map that will display the Spot's price and on click open a small image component showing the Spot's details (completed)
 - Search by Categories
   - Different categories for Spots (requires 'tags' column in spots table)
 
