@@ -67,6 +67,19 @@ CRUD Functionality Here:
 
 ***
 
+
+## `/directions/:spotId`
+## Map Directions to the Spot's location
+
+```
+View directions. Will show a big map and how far in miles and how long by car it takes to reach the spot
+
+Functionality Here: 
+  - Google Maps API
+```
+
+***
+
 ## `/page-not-found`
 ## 404 Page
 
