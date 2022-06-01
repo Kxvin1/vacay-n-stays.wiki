@@ -24,6 +24,7 @@ CRUD Functionality Here:
   - Read: Specific Spot
   - Create/Read/Update/Delete: Review (if they are logged in and created it)
   - Create: Booking (if they are logged in)
+  - Google Maps API
 ```
 
 ***
@@ -61,8 +62,9 @@ If user has no upcoming bookings, display something like this
 ```
 View Search Results. Will show a big map and all results that met the search criteria
 
-CRUD Functionality Here: 
+Functionality Here: 
   - Read: Spots
+  - Google Maps API
 ```
 
 ***
