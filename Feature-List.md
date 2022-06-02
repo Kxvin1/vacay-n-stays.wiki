@@ -75,3 +75,14 @@
 ## 6. Profile (Create and Read Only) 
 - Create: User profiles are automatically created when a user creates an account
 - Read: Users will have their own profile page with their Spots listed where they can Read and Edit or Delete Spots they have created
+
+
+***
+
+
+## 7. Google Maps API
+- When on 'Your Spots' page, the Map shows all of the Spots a user has created via a price Marker
+- When on 'Search Results' page, the Map shows all of the Spots that met the search criteria via a price Marker
+- The Map is interactive and can be fully controlled by the User, such as zooming in or out, and choosing between satellite or street view
+- On 'Your Spots' and 'Search Results' the User can click on a "Recenter" button that will recenter the Map to it's original location
+- By clicking on a button that corresponds to a Spot, the map will automatically zoom and pan to that Spot
